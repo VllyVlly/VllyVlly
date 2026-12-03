@@ -36,5 +36,5 @@ system.
 - Software reliability and security
 
 ## Contact
-[LinkedIn]([YOUR_LINKEDIN](https://www.linkedin.com/in/virelle-lee-luo-yuan-901493346/))
+[LinkedIn](https://www.linkedin.com/in/virelle-lee-luo-yuan-901493346/)
 [Email](mailto:virellelly578@gmail.com)
