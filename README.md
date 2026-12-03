@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Virelle 👋
 
-<!--
-**VllyVlly/VllyVlly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & Engineering @ CUHK-Shenzhen
+Expected Graduation: 2028
 
-Here are some ideas to get you started:
+Interested in backend engineering, computer systems,
+software reliability and applied AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy understanding how systems work beneath the
+surface and applying engineering fundamentals to
+practical software projects.
+
+## Featured Projects
+
+### Gemmini-ila
+Formal instruction-level modelling of the Gemmini
+AI accelerator using C++, ILAng and Z3.
+
+### Mangaggregator
+Full-stack manga discovery platform featuring background
+job processing, database persistence and secure
+web fetching.
+
+### Cheatsheet Maker
+Python toolkit and web application for AI-powered
+document processing and cheat sheet generation with Latex formatting.
+
+### L'Oréal Color Companion
+Computer vision and perceptual color recommendation
+system.
+
+## Interests
+- Backend and distributed systems
+- Operating systems and computer architecture
+- AI infrastructure and applied AI
+- Software reliability and security
+
+## Contact
+[LinkedIn]([YOUR_LINKEDIN](https://www.linkedin.com/in/virelle-lee-luo-yuan-901493346/))
+[Email](mailto:virellelly578@gmail.com)
